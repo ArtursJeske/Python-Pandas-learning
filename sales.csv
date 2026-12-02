@@ -1,0 +1,16 @@
+date,product,region,units,price
+2026-01-03,Coffee,Riga,12,4.50
+2026-01-03,Tea,Tallinn,8,3.20
+2026-01-04,Coffee,Vilnius,15,4.50
+2026-01-04,Cake,Riga,,6.00
+2026-01-05,Tea,Riga,10,3.20
+2026-01-05,Coffee,Tallinn,9,4.50
+2026-01-06,Cake,Vilnius,4,6.00
+2026-01-06,Coffee,,11,4.50
+2026-01-07,Tea,Vilnius,7,3.20
+2026-01-07,Cake,Tallinn,5,6.00
+2026-01-08,Coffee,Riga,14,4.50
+2026-01-08,Tea,Tallinn,,3.20
+2026-01-09,Cake,Riga,6,6.00
+2026-01-09,Coffee,Vilnius,13,4.50
+2026-01-10,Tea,Riga,9,3.20
