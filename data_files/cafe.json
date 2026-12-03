@@ -1,0 +1,1008 @@
+[
+  {
+    "customer_id": 1001,
+    "name": "Olga",
+    "email": "olga1@example.com",
+    "joined": "2022-07-14",
+    "home_store_id": 4,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 1899
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Cappuccino",
+      "Espresso",
+      "Orange Juice"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-02-12",
+        "store_id": 1,
+        "amount": 5.97
+      },
+      {
+        "date": "2026-02-14",
+        "store_id": 4,
+        "amount": 19.26
+      }
+    ]
+  },
+  {
+    "customer_id": 1002,
+    "name": "Peteris",
+    "email": "peteris2@example.com",
+    "joined": "2024-06-24",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 814
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Hot Chocolate"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-01-07",
+        "store_id": 4,
+        "amount": 5.42
+      },
+      {
+        "date": "2026-02-12",
+        "store_id": 1,
+        "amount": 13.2
+      }
+    ]
+  },
+  {
+    "customer_id": 1003,
+    "name": "Kati",
+    "email": "kati3@example.com",
+    "joined": "2023-03-14",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 2350
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Flat White",
+      "Green Tea",
+      "Orange Juice"
+    ],
+    "newsletter": false,
+    "visits": []
+  },
+  {
+    "customer_id": 1004,
+    "name": "Lukas",
+    "email": "lukas4@example.com",
+    "joined": "2024-02-07",
+    "home_store_id": 1,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 780
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Cappuccino",
+      "Carrot Cake",
+      "Latte"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-02-04",
+        "store_id": 1,
+        "amount": 20.21
+      },
+      {
+        "date": "2026-02-09",
+        "store_id": 5,
+        "amount": 17.86
+      },
+      {
+        "date": "2026-03-14",
+        "store_id": 2,
+        "amount": 5.64
+      },
+      {
+        "date": "2026-03-17",
+        "store_id": 5,
+        "amount": 2.67
+      }
+    ]
+  },
+  {
+    "customer_id": 1005,
+    "name": "Inese",
+    "email": "inese5@example.com",
+    "joined": "2024-02-20",
+    "home_store_id": 4,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 692
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Bagel",
+      "Cappuccino"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-02-11",
+        "store_id": 1,
+        "amount": 5.08
+      },
+      {
+        "date": "2026-02-15",
+        "store_id": 1,
+        "amount": 17.54
+      },
+      {
+        "date": "2026-02-21",
+        "store_id": 4,
+        "amount": 15.22
+      }
+    ]
+  },
+  {
+    "customer_id": 1006,
+    "name": "Rokas",
+    "email": "rokas6@example.com",
+    "joined": "2023-07-20",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1586
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Croissant",
+      "Espresso",
+      "Orange Juice"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-09",
+        "store_id": 2,
+        "amount": 3.19
+      },
+      {
+        "date": "2026-02-20",
+        "store_id": 2,
+        "amount": 7.33
+      },
+      {
+        "date": "2026-03-13",
+        "store_id": 3,
+        "amount": 11.69
+      }
+    ]
+  },
+  {
+    "customer_id": 1007,
+    "name": "Mari",
+    "email": null,
+    "joined": "2022-02-28",
+    "home_store_id": 5,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 2054
+    },
+    "address": {
+      "city": "Kaunas",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Cappuccino"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-01-26",
+        "store_id": 1,
+        "amount": 20.14
+      },
+      {
+        "date": "2026-01-27",
+        "store_id": 3,
+        "amount": 20.82
+      },
+      {
+        "date": "2026-02-09",
+        "store_id": 3,
+        "amount": 6.26
+      },
+      {
+        "date": "2026-03-01",
+        "store_id": 2,
+        "amount": 4.53
+      },
+      {
+        "date": "2026-03-24",
+        "store_id": 3,
+        "amount": 17.45
+      }
+    ]
+  },
+  {
+    "customer_id": 1008,
+    "name": "Arturs",
+    "email": "arturs8@example.com",
+    "joined": "2023-12-19",
+    "home_store_id": 4,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1154
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Carrot Cake",
+      "Flat White",
+      "Hot Chocolate"
+    ],
+    "newsletter": true,
+    "visits": []
+  },
+  {
+    "customer_id": 1009,
+    "name": "Greta",
+    "email": "greta9@example.com",
+    "joined": "2023-11-28",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1243
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Bagel",
+      "Espresso"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-15",
+        "store_id": 4,
+        "amount": 10.64
+      },
+      {
+        "date": "2026-02-10",
+        "store_id": 2,
+        "amount": 9.28
+      }
+    ]
+  },
+  {
+    "customer_id": 1010,
+    "name": "Viktor",
+    "email": "viktor10@example.com",
+    "joined": "2022-12-05",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 295
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Carrot Cake"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-02-02",
+        "store_id": 2,
+        "amount": 24.31
+      },
+      {
+        "date": "2026-02-11",
+        "store_id": 2,
+        "amount": 22.81
+      },
+      {
+        "date": "2026-02-14",
+        "store_id": 4,
+        "amount": 12.61
+      },
+      {
+        "date": "2026-03-04",
+        "store_id": 4,
+        "amount": 4.67
+      },
+      {
+        "date": "2026-03-23",
+        "store_id": 2,
+        "amount": 18.63
+      }
+    ]
+  },
+  {
+    "customer_id": 1011,
+    "name": "Signe",
+    "email": "signe11@example.com",
+    "joined": "2022-11-02",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 1804
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Flat White",
+      "Orange Juice"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-16",
+        "store_id": 4,
+        "amount": 16.61
+      },
+      {
+        "date": "2026-02-11",
+        "store_id": 1,
+        "amount": 17.12
+      },
+      {
+        "date": "2026-02-19",
+        "store_id": 3,
+        "amount": 12.22
+      },
+      {
+        "date": "2026-02-22",
+        "store_id": 5,
+        "amount": 19.57
+      }
+    ]
+  },
+  {
+    "customer_id": 1012,
+    "name": "Jonas",
+    "email": "jonas12@example.com",
+    "joined": "2024-02-26",
+    "home_store_id": 4,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1039
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Hot Chocolate"
+    ],
+    "newsletter": true,
+    "visits": []
+  },
+  {
+    "customer_id": 1013,
+    "name": "Helena",
+    "email": "helena13@example.com",
+    "joined": "2022-05-25",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1651
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Carrot Cake"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-10",
+        "store_id": 1,
+        "amount": 23.32
+      },
+      {
+        "date": "2026-01-16",
+        "store_id": 5,
+        "amount": 10.3
+      },
+      {
+        "date": "2026-02-22",
+        "store_id": 3,
+        "amount": 15.8
+      },
+      {
+        "date": "2026-03-13",
+        "store_id": 2,
+        "amount": 24.07
+      }
+    ]
+  },
+  {
+    "customer_id": 1014,
+    "name": "Raivis",
+    "email": null,
+    "joined": "2022-03-06",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 1956
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Croissant"
+    ],
+    "newsletter": true,
+    "visits": []
+  },
+  {
+    "customer_id": 1015,
+    "name": "Agne",
+    "email": "agne15@example.com",
+    "joined": "2024-07-26",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1102
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Cheesecake",
+      "Flat White"
+    ],
+    "newsletter": true,
+    "visits": []
+  },
+  {
+    "customer_id": 1016,
+    "name": "Kaspar",
+    "email": "kaspar16@example.com",
+    "joined": "2024-08-11",
+    "home_store_id": 5,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 667
+    },
+    "address": {
+      "city": "Kaunas",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Bagel"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-02-19",
+        "store_id": 3,
+        "amount": 12.38
+      }
+    ]
+  },
+  {
+    "customer_id": 1017,
+    "name": "Dace",
+    "email": "dace17@example.com",
+    "joined": "2024-06-15",
+    "home_store_id": 1,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 24
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Espresso",
+      "Green Tea"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-01-13",
+        "store_id": 2,
+        "amount": 17.63
+      },
+      {
+        "date": "2026-01-28",
+        "store_id": 1,
+        "amount": 8.83
+      },
+      {
+        "date": "2026-02-19",
+        "store_id": 2,
+        "amount": 18.86
+      }
+    ]
+  },
+  {
+    "customer_id": 1018,
+    "name": "Matas",
+    "email": "matas18@example.com",
+    "joined": "2023-09-07",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 269
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Black Tea",
+      "Croissant",
+      "Latte"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-01-04",
+        "store_id": 2,
+        "amount": 9.05
+      },
+      {
+        "date": "2026-01-13",
+        "store_id": 5,
+        "amount": 14.09
+      },
+      {
+        "date": "2026-01-21",
+        "store_id": 2,
+        "amount": 20.69
+      },
+      {
+        "date": "2026-01-22",
+        "store_id": 5,
+        "amount": 9.64
+      },
+      {
+        "date": "2026-03-29",
+        "store_id": 3,
+        "amount": 10.85
+      }
+    ]
+  },
+  {
+    "customer_id": 1019,
+    "name": "Sandra",
+    "email": "sandra19@example.com",
+    "joined": "2022-06-14",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 451
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Flat White",
+      "Green Tea",
+      "Latte"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-05",
+        "store_id": 5,
+        "amount": 22.56
+      },
+      {
+        "date": "2026-01-27",
+        "store_id": 5,
+        "amount": 19.34
+      },
+      {
+        "date": "2026-02-09",
+        "store_id": 5,
+        "amount": 22.6
+      }
+    ]
+  },
+  {
+    "customer_id": 1020,
+    "name": "Erik",
+    "email": "erik20@example.com",
+    "joined": "2022-01-23",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 789
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Black Tea"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-31",
+        "store_id": 5,
+        "amount": 19.3
+      },
+      {
+        "date": "2026-02-03",
+        "store_id": 5,
+        "amount": 5.26
+      },
+      {
+        "date": "2026-02-06",
+        "store_id": 1,
+        "amount": 7.92
+      },
+      {
+        "date": "2026-03-01",
+        "store_id": 1,
+        "amount": 8.41
+      }
+    ]
+  },
+  {
+    "customer_id": 1021,
+    "name": "Zane",
+    "email": null,
+    "joined": "2022-06-29",
+    "home_store_id": 5,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 1866
+    },
+    "address": {
+      "city": "Kaunas",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Cappuccino"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-02-23",
+        "store_id": 5,
+        "amount": 6.92
+      },
+      {
+        "date": "2026-03-06",
+        "store_id": 2,
+        "amount": 19.99
+      }
+    ]
+  },
+  {
+    "customer_id": 1022,
+    "name": "Domas",
+    "email": "domas22@example.com",
+    "joined": "2023-03-10",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1251
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Cappuccino",
+      "Croissant",
+      "Hot Chocolate"
+    ],
+    "newsletter": true,
+    "visits": []
+  },
+  {
+    "customer_id": 1023,
+    "name": "Kristel",
+    "email": "kristel23@example.com",
+    "joined": "2022-05-12",
+    "home_store_id": 1,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 698
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Bagel",
+      "Black Tea",
+      "Hot Chocolate"
+    ],
+    "newsletter": true,
+    "visits": []
+  },
+  {
+    "customer_id": 1024,
+    "name": "Uldis",
+    "email": "uldis24@example.com",
+    "joined": "2024-07-16",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1265
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Green Tea"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-18",
+        "store_id": 1,
+        "amount": 23.37
+      },
+      {
+        "date": "2026-02-07",
+        "store_id": 5,
+        "amount": 5.28
+      },
+      {
+        "date": "2026-02-22",
+        "store_id": 5,
+        "amount": 19.13
+      },
+      {
+        "date": "2026-03-10",
+        "store_id": 5,
+        "amount": 18.6
+      }
+    ]
+  },
+  {
+    "customer_id": 1025,
+    "name": "Austeja",
+    "email": "austeja25@example.com",
+    "joined": "2023-05-04",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 330
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Cheesecake",
+      "Espresso"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-29",
+        "store_id": 2,
+        "amount": 3.06
+      },
+      {
+        "date": "2026-03-01",
+        "store_id": 3,
+        "amount": 23.31
+      },
+      {
+        "date": "2026-03-28",
+        "store_id": 3,
+        "amount": 16.76
+      }
+    ]
+  },
+  {
+    "customer_id": 1026,
+    "name": "Siim",
+    "email": "siim26@example.com",
+    "joined": "2024-01-19",
+    "home_store_id": 4,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 350
+    },
+    "address": {
+      "city": "Riga",
+      "country": "Latvia"
+    },
+    "favorite_products": [
+      "Cappuccino",
+      "Carrot Cake"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-01-01",
+        "store_id": 1,
+        "amount": 23.49
+      },
+      {
+        "date": "2026-03-28",
+        "store_id": 3,
+        "amount": 20.6
+      }
+    ]
+  },
+  {
+    "customer_id": 1027,
+    "name": "Linda",
+    "email": "linda27@example.com",
+    "joined": "2022-01-18",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 2117
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Cappuccino",
+      "Croissant"
+    ],
+    "newsletter": false,
+    "visits": [
+      {
+        "date": "2026-01-10",
+        "store_id": 2,
+        "amount": 7.73
+      },
+      {
+        "date": "2026-01-26",
+        "store_id": 4,
+        "amount": 14.44
+      },
+      {
+        "date": "2026-03-16",
+        "store_id": 4,
+        "amount": 22.02
+      }
+    ]
+  },
+  {
+    "customer_id": 1028,
+    "name": "Paulius",
+    "email": null,
+    "joined": "2022-04-29",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Silver",
+      "points": 1031
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Carrot Cake",
+      "Green Tea"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-02-08",
+        "store_id": 4,
+        "amount": 12.71
+      },
+      {
+        "date": "2026-03-25",
+        "store_id": 1,
+        "amount": 22.02
+      }
+    ]
+  },
+  {
+    "customer_id": 1029,
+    "name": "Evelin",
+    "email": "evelin29@example.com",
+    "joined": "2024-01-17",
+    "home_store_id": 2,
+    "loyalty": {
+      "tier": "Gold",
+      "points": 2486
+    },
+    "address": {
+      "city": "Tallinn",
+      "country": "Estonia"
+    },
+    "favorite_products": [
+      "Orange Juice"
+    ],
+    "newsletter": true,
+    "visits": [
+      {
+        "date": "2026-01-06",
+        "store_id": 3,
+        "amount": 8.91
+      },
+      {
+        "date": "2026-01-10",
+        "store_id": 2,
+        "amount": 5.74
+      },
+      {
+        "date": "2026-03-15",
+        "store_id": 3,
+        "amount": 5.79
+      },
+      {
+        "date": "2026-03-21",
+        "store_id": 2,
+        "amount": 23.22
+      },
+      {
+        "date": "2026-03-28",
+        "store_id": 3,
+        "amount": 21.05
+      }
+    ]
+  },
+  {
+    "customer_id": 1030,
+    "name": "Martins",
+    "email": "martins30@example.com",
+    "joined": "2023-06-25",
+    "home_store_id": 3,
+    "loyalty": {
+      "tier": "Bronze",
+      "points": 288
+    },
+    "address": {
+      "city": "Vilnius",
+      "country": "Lithuania"
+    },
+    "favorite_products": [
+      "Bagel",
+      "Black Tea",
+      "Hot Chocolate"
+    ],
+    "newsletter": true,
+    "visits": []
+  }
+]
